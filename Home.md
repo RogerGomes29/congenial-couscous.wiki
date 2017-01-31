@@ -21,6 +21,6 @@ Challenges faced include using the actionlib's SimpleAction Client and MoveBaseA
 ##Credits
 D3 Service Implementation: [Ian Wakely](https://github.com/raveious)  
 Obstacle and Collision Avoidance and Navigation: [Prithvi Kambhampati](https://github.com/PrithviKambhampati)  
-Integration Testing, Launch File, Documentation: [Roger Gomes](https://github.com/RogerGomes29)
+Service Integration, Testing, Launch File, Documentation: [Roger Gomes](https://github.com/RogerGomes29)
 
 
