@@ -18,6 +18,23 @@ The LMS Sick 111 front laser's LaserScan data is primarily used by the gmapping 
 ##Challenges Faced
 Challenges faced include using the actionlib's SimpleAction Client and MoveBaseAction for publishing the PoseStamped 2d Navigation goals to Jackal. For the implementation of Obstacle and Collision Avoidance algorithm understanding the LaserScan data message obtained from callback was quite daunting
 
+##Running the Code
+After cloning this repository, follow the below mentioned steps to setup the development environment.  
+```  
+$ cd catkin_ws/src  
+$ catkin_init_workspace  
+$ cd ..  
+$ git submodule init  
+$ git submodule update  
+```  
+
+Finally, you can the project can be built as follows.  
+
+```  
+$ catkin_make  
+$ source devel/setup.bash  
+```  
+
 ##Credits
 D3 Service Implementation: [Ian Wakely](https://github.com/raveious)  
 Obstacle and Collision Avoidance and Navigation: [Prithvi Kambhampati](https://github.com/PrithviKambhampati)  
