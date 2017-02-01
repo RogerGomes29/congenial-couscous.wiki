@@ -36,7 +36,7 @@ $ source devel/setup.bash
 ```  
 
 ##Credits
-D3 Service Implementation: [Ian Wakely](https://github.com/raveious)  
+D3 Navigation Implementation: [Ian Wakely](https://github.com/raveious)  
 Obstacle and Collision Avoidance and Navigation: [Prithvi Kambhampati](https://github.com/PrithviKambhampati)  
 Service Integration, Testing, Launch File, Documentation: [Roger Gomes](https://github.com/RogerGomes29)
 
